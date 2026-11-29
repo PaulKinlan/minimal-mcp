@@ -13,12 +13,17 @@
     "cf-typegen": "wrangler types"
   },
   "dependencies": {
-    "hono": "^4.8.3"
+    "hono": "^4.13.17"
   },
   "devDependencies": {
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.5",
     "typescript": "~5.8.3",
-    "vitest": "^3.2.4",
-    "wrangler": "^4.23.0"
+    "vitest": "^5.1.0",
+    "wrangler": "^4.158.0"
+  },
+  "overrides": {
+    "postcss": "^8.5.32",
+    "undici": "^7.30.2",
+    "vite": "^7.3.7"
   }
 }
